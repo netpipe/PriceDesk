@@ -1,4 +1,4 @@
-QT       += core gui widgets network sql svg
+QT       += core gui widgets network sql
 QT       += texttospeech      # optional; remove if not available
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
