@@ -69,7 +69,7 @@ int main(int argc, char *argv[])
                                    .arg(ltc, 0, 'f', 2)
                                    .arg(doge, 0, 'f', 5));
 
-                label2->setText(QString("BTC: $%1    LTC: CA$%2    DOGE: CA$%3")
+                label2->setText(QString("BTC: $%1    LTC: $%2    DOGE: $%3")
                                    .arg(btc2, 0, 'f', 2)
                                    .arg(ltc2, 0, 'f', 2)
                                    .arg(doge2, 0, 'f', 5));
@@ -82,7 +82,7 @@ int main(int argc, char *argv[])
     window.show();
 
     // Load once on startup
-    fetchPrices();
+   // fetchPrices();
 
     return app.exec();
 }
